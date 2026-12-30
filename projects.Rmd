@@ -62,7 +62,9 @@ output:
         <img src="images/EV_diagram.png" alt="Community-Centric EV Charging"
              style="width: 275px; height: 275px; object-fit: contain; border-radius: 8px;">
         <div style="margin-top: 8px;">
-          <a href="https://doi.org/10.48550/arXiv.2606.02848" target="_blank">[Paper]</a>
+          <a href="https://doi.org/10.48550/arXiv.2606.02848" target="_blank">[Paper: Driver activity]</a><br>
+          <a href="https://arxiv.org/abs/2611.35238" target="_blank">[Paper: Charging preferences]</a><br>
+          <a href="https://doi.org/10.1038/s44333-026-00130-3" target="_blank">[Paper: Local businesses]</a>
         </div>
       </div>
 
@@ -70,7 +72,7 @@ output:
         <h3>Community-Centric EV Charging</h3>
         <div style="color: #555; font-size: 0.9em; margin-bottom: 15px;">
           <strong>Collaborators:</strong>  Anne Driscoll; Xiyuan Ren; Salsabil Salah;
-          Marta González; Joseph Chow; Takahiro Yabe
+          Marta González; Joseph Chow; Takahiro Yabe; Yunyi Wang; Mavin De Silva; Tadachika Nakayama
         </div>
         <p>
         Electric vehicle charging stations (EVCS) constitute a critical component of modern urban infrastructure, and the rate of
@@ -154,7 +156,7 @@ output:
           <strong>Collaborators:</strong> Chitra Dangwal; Dylan Kato; Marta González
         </div>
         <p>
-          Police response time is a central dimension of public safety and a key consideration in debates over alternative emergency response models. This work uses spatial network analysis to examine how reductions in police staffing may affect response times in urban settings. Modeling Chicago’s transportation system as a network, we simulate police responses from stations to incident locations and evaluate the effects of reallocating certain incident types to alternative responders. Using Chicago’s large, open-source police incident response dataset, we assess how response times change under a range of staffing and incident-allocation scenarios. Our results suggest that the current response time distribution can be maintained with a 30–60% reduction in police staffing levels, provided that some incidents are redirected to non-police responders.
+          Police response time is a central dimension of public safety and a key consideration in debates over alternative emergency response models. This work uses spatial network analysis to examine how reductions in police staffing may affect response times in urban settings. Modeling Chicago’s transportation system as a network, we simulate police responses from stations to incident locations and evaluate the effects of reallocating certain incident types to alternative responders. Using Chicago’s large, open-source police incident response dataset, we assess how response times change under a range of staffing and incident-allocation scenarios. Our results suggest that the current response time distribution could be maintained with a 30–60% reduction in police staffing levels, provided that some incidents are redirected to non-police responders.
         </p>
       </div>
     </section>
@@ -162,19 +164,39 @@ output:
   </div>
 </div>
 
+<!-- Publications -->
+<section class="lab-section" style="padding-top: 20px; padding-bottom: 60px;">
+  <h2 style="text-align: center; font-size: 2em; margin-bottom: 30px; color: #333;">Publications</h2>
+
+  <div style="color: #444; font-size: 1.1rem; line-height: 1.7; text-align: left; max-width: 800px; margin: 0 auto;">
+
+    <h3 style="font-size: 1.25rem; margin-bottom: 15px; color: #333;">Peer-Reviewed Articles</h3>
+
+    <div style="margin-bottom: 18px;">
+      De Silva, M. Mavin, <strong>Callie Clark</strong>, Tadachika Nakayama, and Takahiro Yabe. &ldquo;Causal spillover effects of electric vehicle charging station placement on local businesses: A staggered adoption study.&rdquo; <a href="https://doi.org/10.1038/s44333-026-00130-3" target="_blank"><em>npj Sustainable Mobility and Transport</em></a> 3, no. 1 (2026): 62.
+    </div>
+
+    <div style="margin-bottom: 18px;">
+      <strong>Clark, Callie</strong>, Christa Perfit, and Alice Reznickova. &ldquo;A multi-dimensional access index: Exploring emergency food assistance in New York City.&rdquo; <a href="https://doi.org/10.1016/j.healthplace.2024.103319" target="_blank"><em>Health &amp; Place</em></a> 89 (2024): 103319.
+    </div>
+
+    <div style="margin-bottom: 18px;">
+      <strong>Clark, Callie</strong>, Chitra Dangwal, Dylan Kato, and Marta C. González. &ldquo;A network spatial analysis simulating response time to calls for service at variable staffing levels.&rdquo; <a href="https://link.springer.com/article/10.1140/epjs/s11734-021-00344-1" target="_blank"><em>European Physical Journal Special Topics</em></a> 231, no. 9 (2022): 1645&ndash;1653.
+    </div>
+
+    <h3 style="font-size: 1.25rem; margin: 30px 0 15px 0; color: #333;">Submitted and Under Review</h3>
+
+    <div style="margin-bottom: 18px;">
+      Ren, Xiyuan, <strong>Callie Clark</strong>, Yunyi Wang, Takahiro Yabe, and Joseph Y. J. Chow. &ldquo;AMXL-z: Modeling taste heterogeneity in large-scale GPS data with an application to public EV charging.&rdquo; Submitted. Preprint, <a href="https://arxiv.org/abs/2611.35238" target="_blank"><em>arXiv</em></a> (2026).
+    </div>
+
+    <div style="margin-bottom: 18px;">
+      <strong>Clark, Callie</strong>, Anne Driscoll, Xiyuan Ren, Salsabil Salah, Marta C. González, Joseph Y. J. Chow, and Takahiro Yabe. &ldquo;Using large scale GPS data to reveal EV driver activity patterns beyond charging sessions.&rdquo; Under review. Preprint, <a href="https://doi.org/10.48550/arXiv.2606.02848" target="_blank"><em>arXiv</em></a> (2026).
+    </div>
 
 
-
+  </div>
 </section>
 
-<!-- Delineation line --> <!-- Publications --> <section class="lab-section" style="padding-top: 20px; padding-bottom: 60px;"> <h2 style="text-align: center; font-size: 2em; margin-bottom: 30px; color: #333;"> Publications </h2> <div style="color: #444; font-size: 1.1rem; line-height: 1.7; text-align: left; max-width: 800px; margin: 0 auto;"> <div style="margin-bottom: 18px;"> <div style="margin-bottom: 18px;">
-  <strong>Clark, Callie</strong>, Anne Driscoll, Xiyuan Ren, Salsabil Salah, Marta C. González, Joseph Y. J. Chow, and Takahiro Yabe. &ldquo;Using large scale GPS data to reveal EV driver activity patterns beyond charging sessions.&rdquo;
-  <a href="https://doi.org/10.48550/arXiv.2606.02848">
-    <em>arXiv</em>
-  </a>
-  (2026).
-</div>De Silva, Mavin M., <strong>Callie Clark</strong>, Tadachika Nakayama, and Takahiro Yabe. “Causal spillover effects of electric vehicle charging station placement on local businesses: A staggered adoption study.” <a href="https://arxiv.org/abs/2511.19507"> <em>arXiv</em> </a> (2025). </div> <div style="margin-bottom: 18px;"> <strong>Clark, Callie</strong>, Christa Perfit, and Alice Reznickova. “A multi-dimensional access index: Exploring emergency food assistance in New York City.” <a href="https://doi.org/10.1016/j.healthplace.2024.103319"> <em>Health &amp; Place</em> </a> 89 (2024): 103319. </div> <div style="margin-bottom: 18px;"> <strong>Clark, Callie</strong>, Chhavi Dangwal, Daisuke Kato, and others. “A network spatial analysis simulating response time to calls for service at variable staffing levels.” <a href="https://link.springer.com/article/10.1140/epjs/s11734-021-00344-1"> <em>European Physical Journal Special Topics</em> </a> 231 (2022): 1645–1653. </div> </div>
-
 ```
-
 
